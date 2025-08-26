@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinite Creative Asset Vault</title>
+    <style>
+        :root {
+            --primary-color: #1a1a1a;
+            --secondary-color: #f0f0f0;
+            --accent-color: #007bff;
+            --text-color: #e0e0e0;
+            --card-bg: #2a2a2a;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #3a3a3a, #1a1a1a);
+            border-bottom: 5px solid var(--accent-color);
+        }
+        .header h1 {
+            font-size: 3rem;
+            margin: 0;
+            color: #ffffff;
+            font-weight: 700;
+        }
+        .header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            color: var(--secondary-color);
+        }
+        .section {
+            padding: 40px 0;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: var(--accent-color);
+        }
+        .asset-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .asset-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .asset-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        }
+        .asset-card h3 {
+            margin-top: 0;
+            color: var(--accent-color);
+        }
+        .asset-card p {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #1a1a1a;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        .pricing-section {
+            background-color: var(--card-bg);
+            padding: 40px 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .price {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #ffffff;
+        }
+        .price span {
+            font-size: 1rem;
+            font-weight: normal;
+            color: var(--secondary-color);
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #ffffff;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .cta-button:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+        }
+        .payment-links {
+            margin-top: 30px;
+        }
+        .payment-links p {
+            margin-bottom: 10px;
+        }
+        .payment-links a {
+            color: var(--accent-color);
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+        .payment-links a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2.2rem;
+            }
+            .header p {
+                font-size: 1rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <h1>Infinite Creative Asset Vault</h1>
+            <p>Your weekly subscription to a universe of AI-powered creative assets.</p>
+        </header>
+
+        <main>
+            <section class="section">
+                <h2 class="section-title">What We Offer</h2>
+                <div class="asset-grid">
+                    <div class="asset-card">
+                        <h3>AI Art Prompts</h3>
+                        <p>Generate breathtaking visuals. We provide highly detailed prompts for Midjourney, DALL-E 3, and Stable Diffusion.</p>
+                    </div>
+                    <div class="asset-card">
+                        <h3>Story Starters</h3>
+                        <p>Break through writer's block with unique plot hooks, character concepts, and world-building ideas.</p>
+                    </div>
+                    <div class="asset-card">
+                        <h3>Design Assets</h3>
+                        <p>Access unique color palettes, seamless patterns, and design motifs for your next project.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">Become a Member</h2>
+                <div class="pricing-section">
+                    <h3>Unlock Your Creativity</h3>
+                    <div class="price">$10 <span>/ MONTH</span></div>
+                    <p>Get a fresh batch of unique, high-quality creative assets delivered to you every week. Cancel anytime.</p>
+                    <a href="https://ko-fi.com/james25430" target="_blank" class="cta-button">Subscribe Now via Ko-fi</a>
+                    
+                    <div class="payment-links">
+                        <p>Or use one of these options:</p>
+                        <a href="https://ko-fi.com/james25430" target="_blank">Ko-fi</a> | 
+                        <a href="https://paypal.me/101club" target="_blank">PayPal.me</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Infinite Creative Asset Vault. All rights reserved.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
+Add ContentCraft AI website
